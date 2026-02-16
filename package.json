@@ -1,0 +1,25 @@
+{
+  "name": "my-saas-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "prisma": "latest",
+    "@prisma/client": "latest",
+    "stripe": "latest",
+    "next-auth": "latest",
+    "bcryptjs": "latest"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "@types/react": "latest",
+    "@types/node": "latest"
+  }
+}
